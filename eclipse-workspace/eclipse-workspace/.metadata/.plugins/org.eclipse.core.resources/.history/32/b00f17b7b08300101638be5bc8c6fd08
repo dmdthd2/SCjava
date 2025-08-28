@@ -1,0 +1,26 @@
+package p250828데이터베이스연결;
+
+import java.sql.Connection;
+
+public class ABB {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		try {
+			//1.JDBC 드라이버 적재하기!
+			Class.forName("oracle.jdbc.driver.OracleDriver");
+			
+			//2. 데이터베이스 연결
+			Connection con =
+					DriverManager
+			
+		} catch (ClassNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+
+	}
+
+}

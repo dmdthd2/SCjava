@@ -10,16 +10,21 @@
 		<item key="isRegEx" value="false"/>
 		<item key="replaceBarOpen" value="false"/>
 		<list key="findhistory">
-			<item value="mtotal"/>
-			<item value="menuAdmin"/>
-			<item value="BookLis"/>
-			<item value="BookLsi"/>
-			<item value="menucart"/>
-			<item value="menuintro"/>
-			<item value="menuin"/>
-			<item value="menu"/>
-			<item value="scn"/>
-			<item value="!"/>
+			<item value="printCart"/>
+			<item value="additem"/>
+			<item value="bill"/>
+			<item value="printBook"/>
+			<item value="set"/>
+			<item value="add"/>
+			<item value="insert"/>
+			<item value="in"/>
+			<item value="mCarti"/>
+			<item value="isCar"/>
+			<item value="is"/>
+			<item value="Book"/>
+			<item value="InsertBook"/>
+			<item value="insertBook"/>
+			<item value="insertyBook"/>
 		</list>
 		<list key="replacehistory">
 		</list>
